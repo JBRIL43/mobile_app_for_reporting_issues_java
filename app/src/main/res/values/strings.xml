@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Campus Reporting App</string>
+
+    <!-- MainActivity -->
+    <string name="welcome_title">Welcome to IoT Campus</string>
+    <string name="welcome_description">Report and track campus issues easily.</string>
+    <string name="btn_get_started">Get Started / Report Fault</string>
+
+    <!-- ReportActivity -->
+    <string name="title_report_fault">Report Fault</string>
+    <string name="campus_name">IoT Campus - Hawassa University</string>
+    <string name="label_phone">Phone Number *</string>
+    <string name="hint_phone">Enter your phone number</string>
+    <string name="label_description">Fault Description *</string>
+    <string name="hint_description">e.g., Broken lab equipment in IoT Lab</string>
+    <string name="label_photo_optional">Photo (Optional)</string>
+    <string name="btn_add_photo">Add Photo</string>
+    <string name="label_location">Location *</string>
+    <string name="btn_gps_location">Use GPS Location</string>
+    <string name="text_manual_location">Or enter manually</string>
+    <string name="btn_submit_report">Submit Report</string>
+
+    <!-- SummaryActivity -->
+    <string name="title_review_report">Review Report</string>
+    <string name="label_summary_phone">Phone Number</string>
+    <string name="label_summary_desc">Description</string>
+    <string name="label_summary_location">Location</string>
+    <string name="label_summary_photo">Photo Attached</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_confirm_submit">Confirm &amp; Submit</string>
+
+    <!-- SuccessActivity -->
+    <string name="title_submitted">Report Submitted!</string>
+    <string name="msg_success_submitted">Your fault report has been successfully\nsubmitted.</string>
+    <string name="msg_sms_sent">SMS sent to maintenance team.</string>
+    <string name="label_next_steps">What happens next?</string>
+    <string name="desc_next_steps">Our maintenance team will review your report and contact you shortly on the provided phone number.</string>
+    <string name="label_tracking_id">● Tracking ID: #</string>
+    <string name="btn_back_home">Back to Home</string>
+    <string name="footer_campus">Hawassa University IoT Campus</string>
+    <string name="footer_system">Anonymous Fault Reporting System</string>
+
+    <!-- Logic/Toast Strings -->
+    <string name="error_fill_fields">Please fill required fields</string>
+    <string name="msg_photo_captured">Photo captured!</string>
+    <string name="msg_photo_selected">Photo selected!</string>
+    <string name="error_location_denied">Location permission denied</string>
+    <string name="error_camera_denied">Camera permission denied</string>
+    <string name="msg_location_detected">Location detected!</string>
+    <string name="error_location_failed">Unable to find location. Is GPS on?</string>
+    <string name="dialog_take_photo">Take Photo</string>
+    <string name="dialog_choose_gallery">Choose from Gallery</string>
+</resources>
