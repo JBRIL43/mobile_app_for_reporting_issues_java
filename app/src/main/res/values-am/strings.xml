@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">የካምፓስ ሪፖርት ማድረጊያ መተግበሪያ</string>
+
+    <!-- MainActivity -->
+    <string name="welcome_title">ወደ አይኦቲ (IoT) ካምፓስ እንኳን ደህና መጡ</string>
+    <string name="welcome_description">የካምፓስ ችግሮችን በቀላሉ ሪፖርት ያድርጉ እና ይከታተሉ።</string>
+    <string name="btn_get_started">ይጀምሩ / ብልሽት ሪፖርት ያድርጉ</string>
+
+    <!-- ReportActivity -->
+    <string name="title_report_fault">ብልሽት ሪፖርት ያድርጉ</string>
+    <string name="campus_name">አይኦቲ (IoT) ካምፓስ - ሀዋሳ ዩኒቨርሲቲ</string>
+    <string name="label_phone">ስልክ ቁጥር *</string>
+    <string name="hint_phone">ስልክ ቁጥርዎን ያስገቡ</string>
+    <string name="label_description">የብልሽቱ መግለጫ *</string>
+    <string name="hint_description">ለምሳሌ፡ በ IoT ላብራቶሪ ውስጥ የተሰበረ የላብራቶሪ ዕቃ</string>
+    <string name="label_photo_optional">ፎቶ (አማራጭ)</string>
+    <string name="btn_add_photo">ፎቶ ያክሉ</string>
+    <string name="label_location">ቦታ *</string>
+    <string name="btn_gps_location">የጂፒኤስ (GPS) ቦታ ይጠቀሙ</string>
+    <string name="text_manual_location">ወይም እራስዎ ያስገቡ</string>
+    <string name="btn_submit_report">ሪፖርቱን ያስገቡ</string>
+
+    <!-- SummaryActivity -->
+    <string name="title_review_report">ሪፖርቱን ይከልሱ</string>
+    <string name="label_summary_phone">ስልክ ቁጥር</string>
+    <string name="label_summary_desc">መግለጫ</string>
+    <string name="label_summary_location">ቦታ</string>
+    <string name="label_summary_photo">ፎቶ ተያይዟል</string>
+    <string name="btn_edit">አስተካክል</string>
+    <string name="btn_confirm_submit">አረጋግጥ እና አስገባ</string>
+
+    <!-- SuccessActivity -->
+    <string name="title_submitted">ሪፖርቱ ገብቷል!</string>
+    <string name="msg_success_submitted">የብልሽት ሪፖርትዎ በተሳካ ሁኔታ ገብቷል።</string>
+    <string name="msg_sms_sent">ለጥገና ቡድኑ የኤስኤምኤስ (SMS) መልዕክት ተልኳል።</string>
+    <string name="label_next_steps">ቀጥሎ ምን ይከሰታል?</string>
+    <string name="desc_next_steps">የጥገና ቡድናችን ሪፖርትዎን ይገመግማል እና በሰጡት ስልክ ቁጥር በቅርቡ ያገኝዎታል።</string>
+    <string name="label_tracking_id">● መከታተያ መታወቂያ (ID): #</string>
+    <string name="btn_back_home">ወደ መነሻ ይመለሱ</string>
+    <string name="footer_campus">ሀዋሳ ዩኒቨርሲቲ አይኦቲ (IoT) ካምፓስ</string>
+    <string name="footer_system">ማንነትን የማያሳውቅ የብልሽት ሪፖርት ማድረጊያ ስርዓት</string>
+
+    <!-- Logic/Toast Strings -->
+    <string name="error_fill_fields">እባክዎን አስፈላጊዎቹን ቦታዎች ይሙሉ</string>
+    <string name="msg_photo_captured">ፎቶ ተነስቷል!</string>
+    <string name="msg_photo_selected">ፎቶ ተመርጧል!</string>
+    <string name="error_location_denied">የቦታ ፍቃድ ተከልክሏል</string>
+    <string name="error_camera_denied">የካሜራ ፍቃድ ተከልክሏል</string>
+    <string name="msg_location_detected">ቦታው ታውቋል!</string>
+    <string name="error_location_failed">ቦታ ማግኘት አልተቻለም። ጂፒኤስ (GPS) በርቷል?</string>
+    <string name="dialog_take_photo">ፎቶ አንሳ</string>
+    <string name="dialog_choose_gallery">ከጋለሪ ምረጥ</string>
+</resources>
